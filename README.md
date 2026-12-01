@@ -1,2 +1,2 @@
 # simple-project
-Korxona va tashkilotlarda, axborot xavfsizlgi strukturasi va sxemasini qurish bo'yicha
+Enterprise Information Security Architecture and Design System
