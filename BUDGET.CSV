@@ -1,0 +1,41 @@
+Raqam,Strategiya,Reja,Kompponent,Taxminiy Xarajat (USD),Qolgan Ta'sir,ROI (%)
+1,Preventiv Himoya,IAM,Identity Management Software,5000-10000,Xujumlarni 99.5% oldini olish,800%
+2,Preventiv Himoya,Tarmoq Segmentlashtirilishi,Firewall & VLAN,8000-15000,Xujumning 80% ni lokallash,750%
+3,Preventiv Himoya,Firewall/IPS,NGFW Hardware,10000-20000,Bilingan xujumlarni 90% blokirovka,700%
+4,Preventiv Himoya,Encryption,AES-256 & TLS Implementation,3000-7000,Data shifrlanishi,600%
+5,Preventiv Himoya,Antivirus,Enterprise Antimalware,2000-5000,Malware 95% aniqlash,650%
+6,Preventiv Himoya,Patch Management,WSUS Software,1500-3000,Zararlanishni 70% kamayish,700%
+7,Preventiv Himoya,Email Security,Email Gateway,1000-3000,Phishing 85% kamayish,800%
+8,Preventiv Himoya,VPN,VPN Server & Clients,2000-5000,Uzoq xujumlarni 90% oldini olish,750%
+9,Preventiv Himoya,WAF,Web Application Firewall,2500-6000,Web xujumlarni 88% kamayish,750%
+10,Preventiv Himoya,SDLC,Code Review Tools,3000-8000,Ilovalar zararlanishini 75% kamayish,700%
+11,Preventiv Himoya,DLP,Data Loss Prevention,2000-5000,Ma'lumot o'g'rlashini 80% oldini olish,750%
+12,Preventiv Himoya,Endpoint Protection,EDR & MDM,4000-10000,Endpoint xujumlarni 85% oldini olish,700%
+13,Preventiv Himoya,Training,Security Awareness Program,1000-3000,Xodimlardan xujumlarni 60% kamayish,800%
+14,Preventiv Himoya,Offboarding,Access Management,500-1000,Ichki xujumlarni 100% oldini olish,900%
+15,Preventiv Himoya,Fizik Xavfsizlik,CCTV & Biometric Control,15000-50000,Fizik xujumlarni 95% oldini olish,650%
+,,Preventiv Strategiya Jami,,,60000-120000 USD,
+1,Aniqlash va Qayta,SIEM,Event Management Platform,10000-30000,Xujumlarni o'rtacha 15 min aniqlash,700%
+2,Aniqlash va Qayta,IDS,Network Detection System,5000-15000,Tarmoq xujumlarni 80% aniqlash,650%
+3,Aniqlash va Qayta,Behavioral Analysis,Anomaly Detection Tools,5000-12000,Noormal faoliyatni 85% aniqlash,700%
+4,Aniqlash va Qayta,Log Management,Log Repository & Storage,2000-8000,Tezkor ma'lumot topish,600%
+5,Aniqlash va Qayta,SOC,24/7 Operations Center,50000-200000,Darhol xujumga javob berish,750%
+6,Aniqlash va Qayta,Monitoring,System Monitoring Tools,3000-8000,Real-time threat detection,650%
+7,Aniqlash va Qayta,Forensics,Digital Forensics Tools,4000-10000,Xujumning asosini aniqlash,700%
+8,Aniqlash va Qayta,Threat Intelligence,Threat Feed Integration,3000-8000,Bo'lajak xujumlarni aldindan eng'ilish,750%
+9,Aniqlash va Qayta,IRP,Incident Response Planning,2000-5000,Tashkil qilingan javob berish,800%
+10,Aniqlash va Qayta,Communication,Alert Management System,1000-3000,Darhol khabar berish,700%
+11,Aniqlash va Qayta,Recovery,Backup & Restoration,5000-15000,Tizimlarni tezkor qayta tiklash,700%
+12,Aniqlash va Qayta,Post-Incident,Review & Analysis Tools,1000-3000,Xujum tekrorlanmasligini ta'minlash,750%
+13,Aniqlash va Qayta,Vulnerability,Scanning & Management,3000-10000,Zararlanishlarni aniqlanishi,650%
+14,Aniqlash va Qayta,Penetration,Testing Services,5000-20000,Haqiqiy xujum sinovlari,800%
+15,Aniqlash va Qayta,Compliance,Audit & Framework,3000-8000,Qonuniy talablarga to'g'iligi,700%
+,,Aniqlash va Qayta Strategiya Jami,,,65000-160000 USD,
+,,,JAMI XARAJAT,,,125000-280000 USD,
+
+Mavzu,Qiymat,Izohlar
+Birinchi Yil Xarajati,125000-280000 USD,Installation va implementation
+Ikkinchi Yildan Davom Etuvchi,30000-50000 USD,Maintenance va updates
+3 Yillik TCO,245000-430000 USD,Total cost of ownership
+ROI Vaqti,1.5-2 yil,Break even point
+Yillik Savings (xavfliliklashtirilgun),200000-500000 USD,Xujumning xaraji kamayguvi
